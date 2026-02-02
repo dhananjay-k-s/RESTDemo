@@ -1,0 +1,8 @@
+com\hsbc\controller\HelloController.class
+com\hsbc\service\ProductService.class
+com\hsbc\entity\Product.class
+com\hsbc\entity\Student.class
+com\hsbc\RestDemo01Application.class
+com\hsbc\repo\ProductRepo.class
+com\hsbc\exception\InvalidIdException.class
+com\hsbc\controller\ProductController.class
